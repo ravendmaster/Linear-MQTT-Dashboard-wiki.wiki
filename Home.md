@@ -1,13 +1,13 @@
 # Настройки приложения
-Server
+### Server
 Адрес или ip сервера MQTT (брокер MQTT)
-Port
+### Port
 Порт работы с сервером MQTT
-Username
+### Username
 Имя пользователя для авторизации на сервере MQTT
-Password
+### Password
 Пароль пользователя для авторизации на сервере MQTT
-Subscribe topic
+### Subscribe topic
 Топик, подписка на который происходит, когда приложение работает в интерактивном режиме, или параметр "Application server mode" включен.
 Push notifications subscribe topic
 Топик, подписка на который происходит, когда приложение переходит в фоновый режим и параметр "Keep connection in the bachground for receiving push notifications" включен. При включенном режиме "Application server mode" переход в фоновый режим как таковой не происходит.
