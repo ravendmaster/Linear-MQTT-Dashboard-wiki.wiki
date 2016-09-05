@@ -3,10 +3,10 @@
 * Port - Порт работы с сервером MQTT
 * Username - Имя пользователя для авторизации на сервере MQTT
 * Password - Пароль пользователя для авторизации на сервере MQTT
-* Subscribe topic - Топик, подписка на который происходит, когда приложение работает в интерактивном режиме, или параметр "Application server mode" включен.
 * Push notifications subscribe topic - Топик, подписка на который происходит, когда приложение переходит в фоновый режим и параметр "Keep connection in the bachground for receiving push notifications" включен. При включенном режиме "Application server mode" переход в фоновый режим как таковой не происходит.
 * Keep connection in the bachground for receiving push notifications - Признак того, что приложение, работающее в фоновом режиме должно оставаться подписанным на топик для получения push-уведомлений.
 * Application server mode - Режим работы приложения, при котором приложение остается подписанным на топик из настройки "Subscribe topic" даже при работе в фоновом режиме. cм.[Application server mode](https://github.com/ravendmaster/linear-mqtt-dashboard-wiki/wiki#application-server-mode)
+* Server topic - Топик, через который происходит обмен данными между серверным и клиентскими экземплярами приложения.
 
 # Вкладки
 Одна вкладка соответствует одной приборной панели.
